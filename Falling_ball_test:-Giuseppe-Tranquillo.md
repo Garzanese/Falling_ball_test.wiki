@@ -1,5 +1,3 @@
-# Falling_ball_test: Giuseppe Tranquillo
-
 ## Usage:
 
 ### Parameter Configuration:
